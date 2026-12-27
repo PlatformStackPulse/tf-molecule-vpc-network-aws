@@ -24,7 +24,7 @@ Complete AWS VPC network molecule: a VPC with public/private subnets across avai
 
 ```hcl
 module "vpc_network" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-vpc-network-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-vpc-network-aws.git?ref=v1.2.1"
 
   namespace = "eg"
   stage     = "prod"
